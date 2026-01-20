@@ -9,6 +9,8 @@ const projectRoutes = require('./routes/projects');
 const adminRoutes = require('./routes/admin');
 const sliderRoutes = require('./routes/slider');
 const schemeRoutes = require('./routes/schemes');
+const officeRoutes = require('./routes/offices');
+const serviceRoutes = require('./routes/services');
 
 const applicationRoutes = require('./routes/applications');
 const contactRoutes = require('./routes/contact');
@@ -32,6 +34,8 @@ app.use(morgan('dev'));
 app.use('/api/projects', projectRoutes);
 app.use('/api/slider-images', sliderRoutes);
 app.use('/api/schemes', schemeRoutes);
+app.use('/api/offices', officeRoutes);
+app.use('/api/services', serviceRoutes);
 app.use('/api/admin', adminRoutes);
 
 
